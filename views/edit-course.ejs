@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Course</title>
+</head>
+<body>
+    <h1>edit: <%= editCourse.title %></h1>
+
+    <form action="/course/update/<%= editCourse._id %>" method="post">
+
+        <label for="title">Title:</label>
+        <input type="text" name="title" id="title" value="<%= editCourse.title %>">
+
+        <label for="description">Description:</label>
+        <input type="text" name="description" id="description" value="<%= editCourse.description %>">
+
+        <label for="price">price:</label>
+        <input type="number" name="price" id="price" value="<%= editCourse.price %>">
+
+        <button type="submit">Update Course</button>
+    </form>
+
+
+    
+</body>
+</html>

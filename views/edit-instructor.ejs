@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Instructor</title>
+</head>
+<body>
+    <h1>Edit: <%= editInstructor.name %></h1>
+
+    <form action="/instructors/update/<%= editInstructor._id %>" method="post">
+
+        <label for="name">name:</label>
+        <input type="text" name="name" id="name" value= "<%= editInstructor.name %>">  
+
+        <label for="email">email:</label>
+        <input type="text" name="email" id="email" value="<%= editInstructor.email %>">
+
+        <label for="yearsOfExperience">yearsOfExperience:</label>
+        <input type="number" name="yearsOfExperience" id="yearsOfExperience" value="<%= editInstructor.yearsOfExperience %>">
+        <button type="submit">Edit Instructor</button>
+    </form>
+    
+</body>
+</html>

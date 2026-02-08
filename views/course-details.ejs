@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details</title>
+</head>
+<body>
+    <h1>Course Details</h1>
+
+    <p>title: <%= foundCourse.title %></p>
+    <p>description: <%= foundCourse.description %></p>
+    <p>price: <%= foundCourse.price %></p>
+
+    <form action="/course/delete/<%= foundCourse._id %>" method="post">
+        <button type="submit">Delete Course</button>
+    </form>
+
+    <a href="/course/<%= foundCourse._id %>/edit">Edit Course</a>
+    
+</body>
+</html>

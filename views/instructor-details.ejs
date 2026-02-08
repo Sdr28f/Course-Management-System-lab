@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail-page</title>
+</head>
+<body>
+    <%- include('navbar') %>
+    <h1>Instructor Details</h1>
+
+    <p>Instructor Name: <%= foundInstructor.name %></p>
+    <p>Instructor Email: <%= foundInstructor.email %></p>
+    <p>Years Of Experience: <%= foundInstructor.yearsOfExperience %></p>
+
+    <a href="/instructors">Main page</a>
+
+    <form action="/instructors/delete/<%= foundInstructor._id %>" method="post">
+        <button type="submit">Delete Instructor</button>
+    </form>
+    <a href="/instructors/<%= foundInstructor._id %>/edit">Edit page</a>
+</body>
+</html>

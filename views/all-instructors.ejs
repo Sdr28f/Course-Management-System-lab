@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Instructors</title>
+</head>
+<body>
+    <%- include('navbar') %>
+    <h1>All Instructors</h1>
+
+    <% allInstructors.forEach((oneInstructor)=>{ %>
+
+        <p>name: <%= oneInstructor.name %></p>
+        <p>email: <%= oneInstructor.email  %></p>
+        <p>yearsOfExperience: <%= oneInstructor.yearsOfExperience %></p>
+        
+        <a href="/instructors/<%= oneInstructor._id %>">See Details</a>
+        
+
+
+        <% }) %>
+
+
+
+    
+</body>
+</html>

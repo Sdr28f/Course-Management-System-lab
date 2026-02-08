@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Course</title>
+</head>
+<body>
+     <%- include('navbar') %>
+    <h1>Create Course</h1>
+
+    <form action="/course" method="post">
+        
+        <label for="title">title:</label>
+        <input type="text" name="title" id="title">
+
+             <label for="description">description:</label>
+        <input type="text" name="description" id="description">
+
+             <label for="price">price:</label>
+        <input type="number" name="price" id="price">
+
+        <select name="Instructor" id="">
+            <% allInstructors.forEach((oneInstructor)=>{ %>
+                <option value="<%= oneInstructor._id %>"><%= oneInstructor.name %></option>
+
+
+                <% }) %>
+        </select>
+        
+                <button type="submit">Create Course</button>
+
+    </form>
+    
+</body>
+</html>
